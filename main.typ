@@ -1,6 +1,6 @@
 #import "@preview/charged-ieee:0.1.4": ieee
-
-
+#set page(numbering: "1")
+#set par(first-line-indent: 0pt, hanging-indent: 0pt)
 // The IEEE template inserts a dash after the abstract and index-term labels.
 #show regex("\u{2014}"): [. #h(0.15em)]
 #show: ieee.with(
@@ -125,7 +125,7 @@ where $ε$ is independent of $z$. Increasing the noise level gradually replaces 
 $ dif x_t = -β(t) x_t dif t + sqrt(2β(t)) dif w_t, $
 where $w_t$ is standard Brownian motion and $β(t) ≥ 0$. An initial identity covariance stays fixed under this process @song2021sde.
 
-Write $p_t$ for the density of $x_t$. Its score is $∇_x log p_t(x)$. Under squared-error loss the optimal noise prediction is the conditional mean. For $σ_t > 0$, Tweedie's formula gives
+Write $p_t$ for the density of $x_t$. Its score is $∇_x log p_t (x)$. Under squared-error loss the optimal noise prediction is the conditional mean. For $σ_t > 0$, Tweedie's formula gives
 $ bb(E)[ε mid(|) x_t = x] = -σ_t ∇_x log p_t (x). $
 Noise prediction therefore estimates the score at each training level @efron2011tweedie @hyvarinen2005score @vincent2011dsm. Standard diffusion samplers use these estimates to reverse the noising process @sohldickstein2015deep @ho2020ddpm. Here we also use them to define a deterministic equation for inference.
 
@@ -738,7 +738,7 @@ The following examples give explicit conditioning constants or curvature tests.
 // ============================================================
 
 = Composing Diffusion Factors <sec:composition>
-
+Composing relations works under fiber product the resulting structure is a bipartite factor graph of variables and relations/factors.
 Suppose $M$ factors act on the same state $z$ with compatible scales. Their combined residual is $r(z)=sum_j r_j (z)$. Every common zero is a zero of the sum. The sum may also vanish where nonzero fields cancel. If $r_j=∇U_j$, the pooled potential is $sum_j U_j$, and its exponential $exp(-sum_j U_j)$ is the product of the unnormalized densities $exp(-U_j)$. This is the product-of-experts construction @hinton2002poe @du2023reduce. Normalization constants independent of $z$ drop out of the gradient. The adjoint uses the pooled Jacobian $sum_j ∂r_j$.
 
 Training on residual values at observed states alone admits the trivial solution $r_θ ≡ 0$. Such a field fits every observed zero but has no stable root under @def:stable. Contrastive objectives are one way to distinguish data configurations from alternatives @lecun2006tutorial.
@@ -772,7 +772,7 @@ output are in the paper's `experiments/` folder.
 
 Take the prior $cal(N)(0, v_0 I)$ with $v_0 = 1$, $d = 2$, every coordinate observed, and
 $σ_v = 0.5$. The noise-free node at level $t_k$ contributes $-log p_(t_k) (α_k z)
-= |z|^2 slash (2(v_0 + h_k^2)) + "const"$, so the induced prior is Gaussian with precision
+= |z|^2 #h(0em) slash (2(v_0 + h_k^2)) + "const"$, so the induced prior is Gaussian with precision
 $ κ = λ sum_k w_k h_k^2 / (v_0 + h_k^2) = 0.98004 , $
 slightly below $1 slash v_0$ because of the smoothing of @sec:levels, and the answer to the
 query is the shrinkage $z^* = ρ^2 y slash (κ + ρ^2)$. Three checks:
