@@ -1,0 +1,1 @@
+image → label, one start, test images 1–9000: accuracy 0.9541, converged and stable 0.9470 (accuracy 0.9626 on those, 0.8029 on the rest), 255.4 ms per query (chunks of 100)

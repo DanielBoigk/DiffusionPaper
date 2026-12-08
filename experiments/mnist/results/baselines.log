@@ -1,0 +1,2 @@
+softmax MLP (10 epochs): accuracy 0.9754, ECE 0.0137 on test images 1–9000
+diffusion classifier (K = 32 draws × 10 classes, same network): accuracy 0.9410, 8.2 ms per query

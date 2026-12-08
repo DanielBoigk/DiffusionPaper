@@ -1,0 +1,434 @@
+% Bibliography for "Diffusion Models are Learned Relations".
+% Entries marked (vault) are copied from Lenticulum.jl/docs/src/refs.bib, whose metadata was
+% checked against arXiv and Crossref. The remaining entries are standard textbook references.
+
+% ------------------------------------------------------------------
+% Software accompanying the paper
+% ------------------------------------------------------------------
+
+@software{lenticulum2026,
+  author = {{MathStruct}},
+  title = {{Lenticulum.jl}: Learning Relations on Factor Graphs},
+  version = {20261123-proto},
+  year = {2026},
+  doi = {10.5281/zenodo.23314723},
+  url = {https://github.com/MathStruct/Lenticulum.jl},
+  note = {Julia library, documentation and theory vault at https://mathstruct.org/Lenticulum.jl/}
+}
+
+@article{bezanson2017julia, % (vault)
+  author = {Bezanson, Jeff and Edelman, Alan and Karpinski, Stefan and Shah, Viral B.},
+  title = {Julia: A Fresh Approach to Numerical Computing},
+  journal = {SIAM Review},
+  volume = {59},
+  number = {1},
+  pages = {65--98},
+  year = {2017},
+  doi = {10.1137/141000671}
+}
+
+% ------------------------------------------------------------------
+% Diffusion models, scores, Tweedie
+% ------------------------------------------------------------------
+
+@inproceedings{sohldickstein2015deep, % (vault)
+  author = {Sohl-Dickstein, Jascha and Weiss, Eric and Maheswaranathan, Niru and Ganguli, Surya},
+  title = {Deep Unsupervised Learning using Nonequilibrium Thermodynamics},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  series = {Proceedings of Machine Learning Research},
+  volume = {37},
+  pages = {2256--2265},
+  year = {2015},
+  url = {https://arxiv.org/abs/1503.03585}
+}
+
+@inproceedings{ho2020ddpm, % (vault)
+  author = {Ho, Jonathan and Jain, Ajay and Abbeel, Pieter},
+  title = {Denoising Diffusion Probabilistic Models},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year = {2020},
+  url = {https://arxiv.org/abs/2006.11239}
+}
+
+@inproceedings{song2021sde, % (vault)
+  author = {Song, Yang and Sohl-Dickstein, Jascha and Kingma, Diederik P. and Kumar, Abhishek and Ermon, Stefano and Poole, Ben},
+  title = {Score-Based Generative Modeling through Stochastic Differential Equations},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2021},
+  url = {https://arxiv.org/abs/2011.13456}
+}
+
+@article{hyvarinen2005score, % (vault)
+  author = {Hyvärinen, Aapo},
+  title = {Estimation of Non-Normalized Statistical Models by Score Matching},
+  journal = {Journal of Machine Learning Research},
+  volume = {6},
+  number = {24},
+  pages = {695--709},
+  year = {2005}
+}
+
+@article{vincent2011dsm, % (vault)
+  author = {Vincent, Pascal},
+  title = {A Connection Between Score Matching and Denoising Autoencoders},
+  journal = {Neural Computation},
+  volume = {23},
+  number = {7},
+  pages = {1661--1674},
+  year = {2011},
+  doi = {10.1162/NECO_a_00142}
+}
+
+@article{efron2011tweedie, % (vault)
+  author = {Efron, Bradley},
+  title = {Tweedie's Formula and Selection Bias},
+  journal = {Journal of the American Statistical Association},
+  volume = {106},
+  number = {496},
+  pages = {1602--1614},
+  year = {2011},
+  doi = {10.1198/jasa.2011.tm11181}
+}
+
+% ------------------------------------------------------------------
+% Diffusion models for inverse problems, conditioning, composition
+% ------------------------------------------------------------------
+
+@inproceedings{mardani2024reddiff, % (vault)
+  author = {Mardani, Morteza and Song, Jiaming and Kautz, Jan and Vahdat, Arash},
+  title = {A Variational Perspective on Solving Inverse Problems with Diffusion Models},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2024},
+  url = {https://arxiv.org/abs/2305.04391}
+}
+
+@article{romano2017red, % (vault)
+  author = {Romano, Yaniv and Elad, Michael and Milanfar, Peyman},
+  title = {The Little Engine that Could: Regularization by Denoising ({RED})},
+  journal = {SIAM Journal on Imaging Sciences},
+  volume = {10},
+  number = {4},
+  year = {2017},
+  url = {https://arxiv.org/abs/1611.02862}
+}
+
+@inproceedings{graikos2022plugandplay, % (vault)
+  author = {Graikos, Alexandros and Malkin, Nikolay and Jojic, Nebojsa and Samaras, Dimitris},
+  title = {Diffusion Models as Plug-and-Play Priors},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year = {2022},
+  url = {https://arxiv.org/abs/2206.09012}
+}
+
+@inproceedings{chung2023dps, % (vault)
+  author = {Chung, Hyungjin and Kim, Jeongsol and McCann, Michael T. and Klasky, Marc L. and Ye, Jong Chul},
+  title = {Diffusion Posterior Sampling for General Noisy Inverse Problems},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2023},
+  url = {https://arxiv.org/abs/2209.14687}
+}
+
+@inproceedings{li2023diffclassifier, % (vault)
+  author = {Li, Alexander C. and Prabhudesai, Mihir and Duggal, Shivam and Brown, Ellis and Pathak, Deepak},
+  title = {Your Diffusion Model is Secretly a Zero-Shot Classifier},
+  booktitle = {IEEE/CVF International Conference on Computer Vision (ICCV)},
+  year = {2023},
+  url = {https://arxiv.org/abs/2303.16203}
+}
+
+@article{hinton2002poe, % (vault)
+  author = {Hinton, Geoffrey E.},
+  title = {Training Products of Experts by Minimizing Contrastive Divergence},
+  journal = {Neural Computation},
+  volume = {14},
+  number = {8},
+  pages = {1771--1800},
+  year = {2002},
+  doi = {10.1162/089976602760128018}
+}
+
+@inproceedings{du2023reduce, % (vault)
+  author = {Du, Yilun and Durkan, Conor and Strudel, Robin and Tenenbaum, Joshua B. and Dieleman, Sander and Fergus, Rob and Sohl-Dickstein, Jascha and Doucet, Arnaud and Grathwohl, Will},
+  title = {Reduce, Reuse, Recycle: Compositional Generation with Energy-Based Diffusion Models and {MCMC}},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year = {2023},
+  url = {https://arxiv.org/abs/2302.11552}
+}
+
+% ------------------------------------------------------------------
+% Proximal views
+% ------------------------------------------------------------------
+
+@article{rockafellar1976proximal,
+  author = {Rockafellar, R. Tyrrell},
+  title = {Monotone Operators and the Proximal Point Algorithm},
+  journal = {SIAM Journal on Control and Optimization},
+  volume = {14},
+  number = {5},
+  pages = {877--898},
+  year = {1976},
+  doi = {10.1137/0314056}
+}
+
+@article{parikh2014proximal,
+  author = {Parikh, Neal and Boyd, Stephen},
+  title = {Proximal Algorithms},
+  journal = {Foundations and Trends in Optimization},
+  volume = {1},
+  number = {3},
+  pages = {127--239},
+  year = {2014},
+  doi = {10.1561/2400000003}
+}
+
+@inproceedings{renaud2024snore,
+  author = {Renaud, Marien and Prost, Jean and Leclaire, Arthur and Papadakis, Nicolas},
+  title = {Plug-and-Play Image Restoration with Stochastic deNOising REgularization},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year = {2024},
+  url = {https://arxiv.org/abs/2402.01779}
+}
+
+@misc{renaud2025convergence,
+  author = {Renaud, Marien and Hermant, Julien and Papadakis, Nicolas},
+  title = {Convergence Analysis of a Proximal Stochastic Denoising Regularization Algorithm},
+  year = {2025},
+  url = {https://arxiv.org/abs/2412.08262}
+}
+
+@misc{fang2025proxdm, % (vault)
+  author = {Fang, Zhenghan and Díaz, Mateo and Buchanan, Sam and Sulam, Jeremias},
+  title = {Beyond Scores: Proximal Diffusion Models},
+  year = {2025},
+  url = {https://arxiv.org/abs/2507.08956}
+}
+
+% ------------------------------------------------------------------
+% Implicit differentiation, equilibrium models, numerics
+% ------------------------------------------------------------------
+
+@book{krantz2002implicit,
+  author = {Krantz, Steven G. and Parks, Harold R.},
+  title = {The Implicit Function Theorem: History, Theory, and Applications},
+  publisher = {Birkhäuser},
+  address = {Boston},
+  year = {2002}
+}
+
+@inproceedings{bai2019deq, % (vault)
+  author = {Bai, Shaojie and Kolter, J. Zico and Koltun, Vladlen},
+  title = {Deep Equilibrium Models},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year = {2019},
+  url = {https://arxiv.org/abs/1909.01377}
+}
+
+@misc{kolter2020implicit, % (vault)
+  author = {Kolter, Zico and Duvenaud, David and Johnson, Matt},
+  title = {Deep Implicit Layers: Neural {ODEs}, Deep Equilibrium Models, and Beyond},
+  howpublished = {NeurIPS 2020 tutorial},
+  year = {2020},
+  url = {https://implicit-layers-tutorial.org/}
+}
+
+@inproceedings{fung2022jfb, % (vault)
+  author = {Wu Fung, Samy and Heaton, Howard and Li, Qiuwei and McKenzie, Daniel and Osher, Stanley and Yin, Wotao},
+  title = {{JFB}: Jacobian-Free Backpropagation for Implicit Networks},
+  booktitle = {AAAI Conference on Artificial Intelligence},
+  year = {2022},
+  url = {https://arxiv.org/abs/2103.12803}
+}
+
+@inproceedings{pedregosa2016hoag, % (vault)
+  author = {Pedregosa, Fabian},
+  title = {Hyperparameter Optimization with Approximate Gradient},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year = {2016},
+  url = {https://arxiv.org/abs/1602.02355}
+}
+
+@inproceedings{grazzi2020iteration, % (vault)
+  author = {Grazzi, Riccardo and Franceschi, Luca and Pontil, Massimiliano and Salzo, Saverio},
+  title = {On the Iteration Complexity of Hypergradient Computation},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year = {2020},
+  url = {https://arxiv.org/abs/2006.16218}
+}
+
+@article{saad1986gmres, % (vault)
+  author = {Saad, Youcef and Schultz, Martin H.},
+  title = {{GMRES}: A Generalized Minimal Residual Algorithm for Solving Nonsymmetric Linear Systems},
+  journal = {SIAM Journal on Scientific and Statistical Computing},
+  volume = {7},
+  number = {3},
+  pages = {856--869},
+  year = {1986},
+  doi = {10.1137/0907058}
+}
+
+@book{nocedal2006numopt, % (vault)
+  author = {Nocedal, Jorge and Wright, Stephen J.},
+  title = {Numerical Optimization},
+  edition = {2},
+  publisher = {Springer},
+  year = {2006},
+  doi = {10.1007/978-0-387-40065-5}
+}
+
+@article{more1983trustregion, % (vault)
+  author = {Moré, Jorge J. and Sorensen, D. C.},
+  title = {Computing a Trust Region Step},
+  journal = {SIAM Journal on Scientific and Statistical Computing},
+  volume = {4},
+  number = {3},
+  pages = {553--572},
+  year = {1983},
+  doi = {10.1137/0904038}
+}
+
+@book{shapiro2009lectures,
+  author = {Shapiro, Alexander and Dentcheva, Darinka and Ruszczyński, Andrzej},
+  title = {Lectures on Stochastic Programming: Modeling and Theory},
+  series = {MOS-SIAM Series on Optimization},
+  publisher = {SIAM},
+  address = {Philadelphia},
+  year = {2009}
+}
+
+@book{horn2012matrix,
+  author = {Horn, Roger A. and Johnson, Charles R.},
+  title = {Matrix Analysis},
+  edition = {2},
+  publisher = {Cambridge University Press},
+  year = {2012}
+}
+
+% ------------------------------------------------------------------
+% Approximation theory, ridges
+% ------------------------------------------------------------------
+
+@article{hornik1991approximation, % (vault)
+  author = {Hornik, Kurt},
+  title = {Approximation Capabilities of Multilayer Feedforward Networks},
+  journal = {Neural Networks},
+  volume = {4},
+  number = {2},
+  pages = {251--257},
+  year = {1991},
+  doi = {10.1016/0893-6080(91)90009-T}
+}
+
+@article{pinkus1999mlp, % (vault)
+  author = {Pinkus, Allan},
+  title = {Approximation Theory of the {MLP} Model in Neural Networks},
+  journal = {Acta Numerica},
+  volume = {8},
+  pages = {143--195},
+  year = {1999},
+  doi = {10.1017/S0962492900002919}
+}
+
+@article{genovese2014ridge, % (vault)
+  author = {Genovese, Christopher R. and Perone-Pacifico, Marco and Verdinelli, Isabella and Wasserman, Larry},
+  title = {Nonparametric Ridge Estimation},
+  journal = {The Annals of Statistics},
+  volume = {42},
+  year = {2014},
+  doi = {10.1214/14-AOS1218}
+}
+
+% ------------------------------------------------------------------
+% Energy-based learning, category theory
+% ------------------------------------------------------------------
+
+@incollection{lecun2006tutorial, % (vault)
+  author = {LeCun, Yann and Chopra, Sumit and Hadsell, Raia and Ranzato, Marc'Aurelio and Huang, Fu Jie},
+  title = {A Tutorial on Energy-Based Learning},
+  booktitle = {Predicting Structured Data},
+  publisher = {MIT Press},
+  year = {2006},
+  url = {http://yann.lecun.com/exdb/publis/pdf/lecun-06.pdf}
+}
+
+@inproceedings{cruttwell2022gradient, % (vault)
+  author = {Cruttwell, G. S. H. and Gavranović, Bruno and Ghani, Neil and Wilson, Paul and Zanasi, Fabio},
+  title = {Categorical Foundations of Gradient-Based Learning},
+  booktitle = {European Symposium on Programming (ESOP)},
+  year = {2022},
+  url = {https://arxiv.org/abs/2103.01931}
+}
+
+@misc{stclere2020optics, % (vault)
+  author = {St Clere Smithe, Toby},
+  title = {Bayesian Updates Compose Optically},
+  year = {2020},
+  url = {https://arxiv.org/abs/2006.01631}
+}
+
+@misc{stclere2025autobayes, % (vault)
+  author = {St Clere Smithe, Toby and Perin, Marco},
+  title = {{AutoBayes}: A Compositional Framework for Generalized Variational Inference},
+  year = {2025},
+  url = {https://arxiv.org/abs/2503.18608}
+}
+
+@inproceedings{salimans2021ebm, % (vault)
+  author = {Salimans, Tim and Ho, Jonathan},
+  title = {Should {EBMs} Model the Energy or the Score?},
+  booktitle = {Energy Based Models Workshop, International Conference on Learning Representations (ICLR)},
+  year = {2021}
+}
+
+% --- MNIST (copied from Lenticulum.jl docs/src/refs.bib)
+@article{lecun1998mnist,
+  author = {LeCun, Yann and Bottou, Léon and Bengio, Yoshua and Haffner, Patrick},
+  title = {Gradient-Based Learning Applied to Document Recognition},
+  journal = {Proceedings of the IEEE},
+  volume = {86},
+  number = {11},
+  pages = {2278--2324},
+  year = {1998},
+  doi = {10.1109/5.726791}
+}
+
+@inproceedings{grathwohl2020jem,
+  author = {Grathwohl, Will and Wang, Kuan-Chieh and Jacobsen, Jörn-Henrik and Duvenaud, David and Norouzi, Mohammad and Swersky, Kevin},
+  title = {Your Classifier is Secretly an Energy Based Model and You Should Treat it Like One},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2020},
+  eprint = {1912.03263}
+}
+
+@inproceedings{bao2023unidiffuser,
+  author = {Bao, Fan and Nie, Shen and Xue, Kaiwen and Li, Chongxuan and Pu, Shi and Wang, Yaole and Yue, Gang and Cao, Yue and Su, Hang and Zhu, Jun},
+  title = {One Transformer Fits All Distributions in Multi-Modal Diffusion at Scale},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year = {2023},
+  eprint = {2303.06555}
+}
+
+@inproceedings{lugmayr2022repaint,
+  author = {Lugmayr, Andreas and Danelljan, Martin and Romero, Andres and Yu, Fisher and Timofte, Radu and Van Gool, Luc},
+  title = {{RePaint}: Inpainting using Denoising Diffusion Probabilistic Models},
+  booktitle = {IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year = {2022},
+  eprint = {2201.09865}
+}
+
+@inproceedings{clark2023zeroshot,
+  author = {Clark, Kevin and Jaini, Priyank},
+  title = {Text-to-Image Diffusion Models are Zero-Shot Classifiers},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year = {2023},
+  eprint = {2303.15233}
+}
+
+@inproceedings{ho2022cfg,
+  author = {Ho, Jonathan and Salimans, Tim},
+  title = {Classifier-Free Diffusion Guidance},
+  booktitle = {NeurIPS 2021 Workshop on Deep Generative Models and Downstream Applications},
+  year = {2022},
+  eprint = {2207.12598},
+  archiveprefix = {arXiv}
+}
+

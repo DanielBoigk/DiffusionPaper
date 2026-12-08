@@ -1,0 +1,6 @@
+no stable root: 0 of the tuning queries, 0 of the test queries
+ten starts: 2787 ms per query; one root in 0.9890 of the 2000 queries
+fitted on the tuning images: τ alone 0.0010; τ 0.0010 with κ 0.5258
+Laplace weights, hard assignment   accuracy 0.9350  NLL 1.417  ECE 0.0528  mean max-probability 0.985
+code posterior, τ alone            accuracy 0.9370  NLL 0.387  ECE 0.1787  mean max-probability 0.758
+code posterior, τ and κ            accuracy 0.9370  NLL 0.217  ECE 0.0145  mean max-probability 0.950

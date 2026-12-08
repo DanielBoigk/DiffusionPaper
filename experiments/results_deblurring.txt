@@ -1,0 +1,35 @@
+====================================================================================================
+E. Deblurring: d = 16, 54 bar templates (s = 0.10), Gaussian blur width 2.0 px, sigma_v = 0.10
+   condition number of A: 5.58e+06
+====================================================================================================
+Wiener (best linear)                          mean sq. error 0.4377   bar recovered  57.0 %  
+exact posterior mean (MMSE)                   mean sq. error 0.1809   bar recovered  75.5 %  
+exact MAP                                     mean sq. error 0.2045   bar recovered  78.5 %  
+exact local mode from the Wiener start        mean sq. error 0.3097   bar recovered  58.0 %  
+
+relation t_max=0.01, one answer from Wiener   mean sq. error 0.3127   bar recovered  57.0 %  stable 100 %, median dist. to exact local mode 0.0094
+relation t_max=0.01, lowest-energy answer     mean sq. error 0.2191   bar recovered  76.5 %  same bar as MAP  95 %, median dist. to MAP 0.0087, answers/query 8.6
+relation t_max=0.03, one answer from Wiener   mean sq. error 0.3100   bar recovered  57.0 %  stable 100 %, median dist. to exact local mode 0.0446
+relation t_max=0.03, lowest-energy answer     mean sq. error 0.2333   bar recovered  74.0 %  same bar as MAP  92 %, median dist. to MAP 0.0408, answers/query 8.5
+relation t_max=0.05, one answer from Wiener   mean sq. error 0.3070   bar recovered  57.5 %  stable 100 %, median dist. to exact local mode 0.0863
+relation t_max=0.05, lowest-energy answer     mean sq. error 0.2457   bar recovered  72.0 %  same bar as MAP  90 %, median dist. to MAP 0.0800, answers/query 8.1
+relation t_max=0.10, one answer from Wiener   mean sq. error 0.2995   bar recovered  60.0 %  stable 100 %, median dist. to exact local mode 0.1799
+relation t_max=0.10, lowest-energy answer     mean sq. error 0.2660   bar recovered  68.0 %  same bar as MAP  86 %, median dist. to MAP 0.1820, answers/query 5.2
+
+====================================================================================================
+E'. Deblurring with a learned prior (epsilon-network), t_max = 0.03
+====================================================================================================
+epsilon-network: 141840 parameters, 20000 steps, trained in 534 s (0 = loaded from cache)
+(1) started at the exact answer: does the learned relation have an answer nearby, as the lemma says?
+  converged to a stable answer: 100 %    δ ≤ μ/4: 86 %    moved ≤ 2δ/μ: 100 %
+  moved (learned vs exact answer)          10% 0.0138   median 0.0178   90% 0.0221
+  first-order |J0^-1 Δr(y0)|               10% 0.0137   median 0.0176   90% 0.0219
+  moved / first-order                      10% 0.991   median 1.01   90% 1.02
+  bound 2δ/μ (δ: sup over the ball)        10% 0.228   median 0.3   90% 0.765
+  bound / moved                            10% 12.2   median 18.1   90% 36.7
+  δ                                        10% 6.56   median 8.65   90% 22
+  μ                                        10% 57.6   median 57.6   90% 57.6
+  Jacobian asymmetry |J-J'|/|J|            10% 0.0225   median 0.0257   90% 0.0318
+(2) started at the Wiener estimate, like the exact solve: which answer does the solver reach?
+  stable: 96 %    same bar as the exact answer: 80 %    within 2δ/μ of it: 78 %
+  over the 191 stable answers: mean sq. error learned 0.3870, exact prior 0.3117; bar recovered learned 52.4 %, exact prior 57.1 %

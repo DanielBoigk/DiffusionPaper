@@ -1,0 +1,14 @@
+10 of 100 inpainted
+20 of 100 inpainted
+30 of 100 inpainted
+40 of 100 inpainted
+50 of 100 inpainted
+60 of 100 inpainted
+70 of 100 inpainted
+80 of 100 inpainted
+90 of 100 inpainted
+100 of 100 inpainted
+inpainting, top half clamped, test images 1–100:
+  label of the draw correct 0.400, the judge reads the completed draw as the true digit 0.610 (0.4 s per draw)
+  label of the solved answer correct 0.680, judged 0.560, converged and stable 0.880 (3.1 s per solve)
+  label of the draw agrees with the judge on the completed draw 0.400

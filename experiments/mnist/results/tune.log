@@ -1,0 +1,4 @@
+low (0.002–0.05)   one start: accuracy 0.6320, converged and stable 0.696, 404.3 ms per query
+mid (0.05–0.2)     one start: accuracy 0.9610, converged and stable 0.953, 283.3 ms per query
+high (0.1–0.4)     one start: accuracy 0.9600, converged and stable 0.972, 247.3 ms per query
+wide (0.02–0.5)    one start: accuracy 0.9570, converged and stable 0.974, 355.3 ms per query

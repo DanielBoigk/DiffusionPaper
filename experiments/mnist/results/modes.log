@@ -1,0 +1,22 @@
+mode from a sample label 0: converged false, stable true, 40 iterations, residual 1.5e-03, judged 0, moved 0.416 RMS, 26.2 s
+mode from a sample label 1: converged false, stable true, 28 iterations, residual 2.2e-04, judged 1, moved 0.321 RMS, 1.8 s
+mode from a sample label 2: converged false, stable true, 112 iterations, residual 1.4e-03, judged 2, moved 0.688 RMS, 9.5 s
+mode from a sample label 3: converged false, stable true, 80 iterations, residual 9.4e-04, judged 1, moved 0.703 RMS, 5.2 s
+mode from a sample label 4: converged false, stable true, 52 iterations, residual 5.8e-04, judged 1, moved 0.462 RMS, 5.3 s
+mode from a sample label 5: converged false, stable true, 138 iterations, residual 2.0e-03, judged 7, moved 0.675 RMS, 17.3 s
+mode from a sample label 6: converged false, stable true, 44 iterations, residual 3.7e-03, judged 6, moved 0.568 RMS, 5.8 s
+mode from a sample label 7: converged false, stable true, 36 iterations, residual 1.2e-03, judged 7, moved 0.326 RMS, 7.3 s
+mode from a sample label 8: converged false, stable true, 118 iterations, residual 1.5e-03, judged 1, moved 0.766 RMS, 10.2 s
+mode from a sample label 9: converged false, stable false, 68 iterations, residual 4.9e-03, judged 9, moved 0.496 RMS, 6.4 s
+mode from a blank  label 0: converged false, stable true, 111 iterations, residual 4.2e-04, judged 1, moved 0.989 RMS, 5.9 s
+mode from a blank  label 1: converged false, stable true, 40 iterations, residual 2.2e-04, judged 1, moved 0.996 RMS, 2.3 s
+mode from a blank  label 2: converged false, stable false, 85 iterations, residual 1.9e-02, judged 9, moved 0.969 RMS, 6.0 s
+mode from a blank  label 3: converged false, stable true, 51 iterations, residual 9.4e-04, judged 1, moved 0.984 RMS, 4.1 s
+mode from a blank  label 4: converged false, stable true, 113 iterations, residual 2.9e-04, judged 1, moved 0.988 RMS, 6.2 s
+mode from a blank  label 5: converged false, stable true, 38 iterations, residual 3.9e-04, judged 1, moved 0.995 RMS, 2.4 s
+mode from a blank  label 6: converged false, stable true, 106 iterations, residual 3.5e-04, judged 1, moved 0.992 RMS, 7.2 s
+mode from a blank  label 7: converged false, stable true, 126 iterations, residual 2.9e-04, judged 1, moved 0.993 RMS, 9.5 s
+mode from a blank  label 8: converged false, stable true, 65 iterations, residual 1.9e-03, judged 9, moved 0.970 RMS, 14.2 s
+mode from a blank  label 9: converged false, stable true, 80 iterations, residual 1.6e-03, judged 9, moved 0.978 RMS, 8.4 s
+modes from a sample: converged and stable 0/10, judged as the label 6/10, median 6.9 s
+modes from a blank: converged and stable 0/10, judged as the label 2/10, median 6.1 s

@@ -1,0 +1,5 @@
+the judge on real test images 1–9000: accuracy 0.9730
+label held clean   recognised as the clamped label 0.590, mean judge probability 0.566 (1.7 s per class of 20)
+held, guidance 1   recognised as the clamped label 0.810, mean judge probability 0.797 (0.6 s per class of 20)
+held, guidance 3   recognised as the clamped label 0.520, mean judge probability 0.523 (0.6 s per class of 20)
+label replaced     recognised as the clamped label 0.085, mean judge probability 0.101 (0.6 s per class of 20)
