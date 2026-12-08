@@ -19,7 +19,7 @@ We study queries on a joint diffusion model. A query fixes observed coordinates,
       email: "someaddress@mail.com"
     ),
   ),*/
-  index-terms: ("Adjoint methods", "Bayesian modeling", "Category theory", "Diffusion models", "Factor graphs", "Implicit function theorem", "Implicit learning", "Inverse problems", "Machine learning"),
+  index-terms: ("Adjoint methods", "Bayesian modeling", "Diffusion models", "Factor graphs", "Implicit function theorem", "Implicit learning", "Inverse problems", "Machine learning"),
   bibliography: bibliography("refs.bib"),
   figure-supplement: [Fig.],
 )
@@ -1176,7 +1176,7 @@ SNORE @renaud2024snore @renaud2025convergence gives an explicit stochastic regul
 
 The adjoint is the standard implicit-layer derivative @bai2019deq @kolter2020implicit. Query-dependent free coordinates determine which Jacobian block enters the solve. For energy networks, pooling factors adds potentials as in energy-based learning @lecun2006tutorial.
 
-Parametric lenses provide a vocabulary for a forward map and its derivative pullback @cruttwell2022gradient. Bayesian lenses and statistical games give related perspectives on inference @stclere2020optics @stclere2025autobayes. The results here use residual equations on Euclidean spaces.
+Parametric lenses provide a vocabulary with regards to Category theory for a forward map and its derivative pullback @cruttwell2022gradient. Bayesian lenses and statistical games give related perspectives on inference @stclere2020optics @stclere2025autobayes. The results here use residual equations on Euclidean spaces.
 
 // ============================================================
 // 11. Open problems
@@ -1212,5 +1212,5 @@ An open question is which training losses control this conditioning across queri
 = Acknowledgments
 
 This work was created with assistance from four AI systems (Astra 6.2, Opus 5.5,
-Neon, and Mistral 4).
+Neon, and Mistral Large 4).
 
